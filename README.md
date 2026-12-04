@@ -1,10 +1,13 @@
 # 👨🏻‍💻 Luan Barbosa dos Santos
 
-**`Dados & Engenharia de Dados | Estudante de ADS`**
+**`Engenharia de Dados & Analytics | Estudante de ADS na UVA`**
 
-Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UVA. Sou apaixonado por tecnologia, dados e resolução de problemas.
+Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Cursando Análise e Desenvolvimento de Sistemas na UVA, com foco em Engenharia de Dados, pipelines ETL/ELT e modelagem analítica.
 
 <p align="left">
+  <a href="https://linkedin.com/in/SEU_LINKEDIN_AQUI" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/LuanLuan089?tab=repositories&sort=stargazers">
     <img alt="Total de estrelas" src="https://img.shields.io/github/stars/LuanLuan089?style=for-the-badge&color=55960c&logo=github" />
   </a>
@@ -30,9 +33,16 @@ Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Atualme
 
 ---
 
+### 📜 Certificações & Cursos
+
+- 🎓 **HackerRank:** SQL Basic Certified
+- 📊 **DataCamp:** Introduction to Python | Intermediate SQL | Introduction to Git
+
+---
+
 ### 📊 Estatísticas
 
 <p align="left">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=LuanLuan089&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuanLuan089&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=7" alt="Top Langs" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LuanLuan089&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=LuanLuan089&theme=tokyonight" alt="GitHub Streak" />
 </p>
