@@ -2,14 +2,14 @@
 
 **`Dados & Engenharia de Dados | Estudante de ADS`**
 
-Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Atualmente, estou a cursar Análise e Desenvolvimento de Sistemas na UVA. Sou apaixonado por tecnologia, dados e resolução de problemas.
+Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UVA. Sou apaixonado por tecnologia, dados e resolução de problemas.
 
 <p align="left">
-  <a href="https://github.com/SEU_USUARIO_GITHUB?tab=repositories&sort=stargazers">
-    <img alt="Total de estrelas" src="https://img.shields.io/github/stars/SEU_USUARIO_GITHUB?style=for-the-badge&color=55960c&logo=github" />
+  <a href="https://github.com/LuanLuan089?tab=repositories&sort=stargazers">
+    <img alt="Total de estrelas" src="https://img.shields.io/github/stars/LuanLuan089?style=for-the-badge&color=55960c&logo=github" />
   </a>
-  <a href="https://github.com/SEU_USUARIO_GITHUB?tab=followers">
-    <img alt="Seguidores" src="https://img.shields.io/github/followers/SEU_USUARIO_GITHUB?style=for-the-badge&color=236ad3&logo=github" />
+  <a href="https://github.com/LuanLuan089?tab=followers">
+    <img alt="Seguidores" src="https://img.shields.io/github/followers/LuanLuan089?style=for-the-badge&color=236ad3&logo=github" />
   </a>
 </p>
 
@@ -24,6 +24,7 @@ Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Atualme
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux_/_WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
 </p>
 
@@ -32,6 +33,6 @@ Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Atualme
 ### 📊 Estatísticas
 
 <p align="left">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=7" alt="Top Langs" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=LuanLuan089&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuanLuan089&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=7" alt="Top Langs" />
 </p>
