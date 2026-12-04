@@ -42,7 +42,6 @@ Me chamo Luan Barbosa dos Santos, tenho 18 anos e sou do Rio de Janeiro. Cursand
 
 ### 📊 Estatísticas
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LuanLuan089&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
+<p align="center">
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=LuanLuan089&theme=tokyonight" alt="GitHub Streak" />
 </p>
